@@ -5,6 +5,10 @@ metadata:
   section: "01 Market"
   covers: "Blue Ocean; Five Forces (Porter); PESTLE; Starving crowd; TAM / SAM / SOM"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Market assessment
 
 A starving crowd beats a great product: a market with real pain, money to pay, buyers you can reach and growth will forgive weak marketing, and a market without them won't reward strong marketing. This skill decides, from evidence, whether this market is worth it: who exactly the market is, how big it really is for this business, and what forces make money easy or hard to earn in it. Sizing in three rings keeps ambition (the total market) apart from reach (what this business can actually win).
@@ -121,6 +125,10 @@ End with the **Principle, framework, source** block:
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] Without evidence, no context section was written.
 - [ ] Only the three owned sections changed. Each has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Levitt Marketing Myopia and PLC stages; Christensen Disruptive vs. Sustaining Entry).
 
 ## Principle and source
 

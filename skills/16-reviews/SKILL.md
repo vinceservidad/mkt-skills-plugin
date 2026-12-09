@@ -5,6 +5,10 @@ metadata:
   section: "16 Referral and Community"
   covers: "Reviews"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Reviews
 
 Reviews are proof buyers trust more than anything the business says. A review system works when every customer is asked at a moment they have felt the value, leaving a review takes one click, every review gets a reply (the bad ones most of all), and complaints feed fixes. It fails when only happy customers are asked where the platform forbids it, reviews are bought or rewarded for being positive, fake or staff reviews are posted, or criticism is ignored. Platform rules and consumer-protection law on reviews are strict.

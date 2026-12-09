@@ -5,6 +5,10 @@ metadata:
   section: "16 Referral and Community"
   covers: "Referral program; Word of mouth"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Referral program
 
 Word of mouth already happens; a referral program makes it easier and more frequent. It works when the ask comes at a moment the customer has just felt the value, the referrer has something easy to send, the reward suits the relationship (and is affordable from margin), referred buyers are qualified the same way as any lead, and referrals are tracked well enough to thank people and count results. It fails when the reward is copied from an app, cash is offered where it would embarrass the referrer, the program is announced once and forgotten, or referred customers who don't fit are rewarded anyway. Paid partners are `11-affiliate-jv`.
@@ -29,6 +33,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/referral-guide.md](references/referral-guide.md) for when to ask, reward types and their cost, the kit, qualification, tracking and legal checks.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/methods.md](references/methods.md).
 
 1. **Read word of mouth today.** Count referred leads, clients and close rates by referrer type from `inputs/` with a hand tally (one line per item, counted one by one), compared with other sources. Note when referrals happen (after which moment) and how they are recorded.
 2. **The moment to ask.** Tie the ask to the moment of felt value the evidence shows (a good review, a result, a milestone), not a random email blast.

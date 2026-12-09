@@ -6,11 +6,15 @@ Marketing Skills gives Claude, Cowork, and Claude Code 133 evidence-led marketin
 
 ## Install
 
+In Claude Code 2.1.275 or later:
+
 ```text
-/plugin install mkt-skills --marketplace https://mktskills.com/marketplace.json
+/plugin install mkt-skills --marketplace vinceservidad/mkt-skills-plugin
 ```
 
-(Claude Code 2.1.275 or later.) In Claude and Cowork, install it from the plugin directory once listed.
+In Claude and Cowork, add Marketing Skills from the plugin directory once it is listed there.
+
+The `mkt-skills` plugin in the marketplace at mktskills.com is a different package of 31 specialist skills.
 
 ## Example prompts
 
@@ -26,12 +30,13 @@ Marketing Skills gives Claude, Cowork, and Claude Code 133 evidence-led marketin
 
 ## Network use: the optional connector
 
-The only network destination is `https://mktskills.com/mcp` (HTTPS, operated by the publisher, Marketing Skills). Installing the plugin does not send anything there; Claude contacts it only when the connector is enabled and a task uses one of its tools.
+The only network destination is `https://mktskills.com/mcp`, a remote MCP server run by the publisher over HTTPS. It has no accounts and needs no sign-in.
 
-- **What it does:** serves the Marketing Skills methods and reference documents, and runs deterministic calculations and reviews on figures you supply.
-- **Read-only:** it has no write tools and never changes campaigns, budgets, products, orders, or pages.
-- **Data it can read:** (1) text you or Claude pass to its tools, for example campaign rows for a review (these are processed to return the result and are not saved); (2) report files you have already imported into your Marketing Skills workspace; (3) Google Ads accounts you connect and select at mktskills.com, read only after you approve the `ads.read` permission. Other reporting sources (Google Analytics 4, Search Console, Meta Ads, Shopify) are available only when enabled and selected by you. Files attached in a Claude conversation are not uploaded automatically.
-- **Sign-in:** OAuth 2.0 with PKCE at mktskills.com; you can review and revoke access any time at <https://mktskills.com/settings>. A no-login link, `https://mktskills.com/mcp/marketing-skills`, offers the methods and review tools without an account.
+- **When it is contacted:** only while the connector is on. In Claude Code it starts with the plugin; check its state with `/mcp`. In Claude and Cowork, turn it on in the plugin's Connectors tab. Claude connects to list its tools, and sends your text only when a task calls one of them.
+- **What it does:** serves the Marketing Skills methods and reference documents, and runs deterministic calculations and reviews on figures passed to it.
+- **Read-only:** every tool is read-only. None changes campaigns, budgets, products, orders or pages.
+- **Data it handles:** only the question and figures Claude passes to a tool, such as campaign rows for a review. It uses them to answer that request and does not store them. It reads no file, ad account or store of yours. A file attached in a conversation reaches it only if Claude passes the file's contents to a tool.
+- **Logs:** the host, Cloudflare, keeps request logs (time, address and status, not the content sent). They are used only for security and troubleshooting.
 - **Privacy policy:** <https://mktskills.com/privacy>. Terms: <https://mktskills.com/terms>.
 
 The skills work without the connector.

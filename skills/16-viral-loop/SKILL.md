@@ -5,6 +5,10 @@ metadata:
   section: "16 Referral and Community"
   covers: "K-factor / viral loop; Network effects; Sneezers and IdeaVirus (Godin); STEPPS (Berger)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Viral loop
 
 A viral loop is when using or buying the product leads people to bring in others, who do the same. It is measured by the K-factor (invites sent per user × the share of invites that become users) and the cycle time. It works when sharing is part of the value (a gift, a shared result, an invite that helps both sides), the mechanics are easy, and the loop is measured from real data. It fails when "going viral" is the goal, K-factor is estimated from hope, sharing is forced or spammy, or a loop is designed for a product people don't talk about. Most products never reach a K-factor above 1; loops still help when they lower acquisition cost.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Usa
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/viral-loop-guide.md](references/viral-loop-guide.md) for K-factor and cycle time, STEPPS, network effects, loop mechanics and measurement, and [references/word-of-mouth-classics.md](references/word-of-mouth-classics.md) for Godin's Sneezers and IdeaVirus mechanics and Barnum's truth-grounded talkability triggers.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/methods.md](references/methods.md).
 
 1. **Is there a natural share?** From `inputs/` and Voice of customer, find where customers already share or give (gifts, posts, recommendations), counted with a hand tally (one line per item, counted one by one). Use STEPPS (Berger) to judge why people would share: social currency, triggers, emotion, public, practical value, stories.
 2. **Network effects?** Say whether the product gets better for each user as more join (most don't). If not, the loop is word of mouth and sharing, not a network effect.

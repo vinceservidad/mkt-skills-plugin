@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "Bullet-proof fascinations (Bencivenga); Direct response (discipline); Fascinations (bullets); P.S.; QUEST"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Sales page
 
 A sales page is the offer, the proof and the answers to every objection, in the order the reader needs them. Long copy outperforms short when the reader is interested and the price is high, but only if every section is earned. This skill assembles the page from the decisions already made upstream, so it never invents an offer term, a result or a testimonial.
@@ -82,6 +86,11 @@ End with the **Principle, framework, source** block:
 - [ ] The Anti-AI second pass in `references/anti-ai-check.md` (reader check, 6 whole-piece rules, 13 sentence fixes with 0 em dashes, and final reread) is completed.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Parallel-Lives Narrative Contrast (Martin Conroy) and 5-Dimension Benefit Dimensionalization (Clayton Makepeace).
+- [references/page-build-checklist.md](references/page-build-checklist.md): only when the person asks you to build the approved page itself (HTML, a site builder or a CMS). The checks for structure, type, contrast, interaction, media and speed, each reported as passed or failed.
 
 ## Principle and source
 

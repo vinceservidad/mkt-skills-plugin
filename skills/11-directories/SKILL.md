@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Directory submissions; Product Hunt / launch platforms"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Directories and launch platforms
 
 A directory listing is worth having when the buyer searches there, compares there, or the listing earns trust or a link the buyer sees. Directory submissions fail when the goal is "every directory there is" (most send nothing and some hurt), when a launch platform is chosen because a friend did well there although its audience is not the buyer, or when profiles are left half-filled. This skill picks the few places that fit, fills each profile with true, consistent facts, and judges each on leads or customers it sends. Product Hunt and other launch platforms are judged the same way: on whether the people there are the buyer.

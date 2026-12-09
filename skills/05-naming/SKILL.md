@@ -5,6 +5,10 @@ metadata:
   section: "05 Brand"
   covers: "Naming (product and brand)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Naming
 
 A name is the one brand asset that appears everywhere and is hardest to change, so it should be chosen deliberately, not brainstormed and voted on. A good name is clear about what kind of thing it is, distinctive against the alternatives, easy to say and spell, fits the brand, and can be owned. The first decision is not the name but the name *type*: a feature inside a product rarely needs an invented brand; a new company might. Availability is never assumed: until a clearance search is done, every name is a candidate.

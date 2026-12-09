@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Email marketing; Permission Marketing (Godin)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Email channel
 
 Email is the channel a business owns, so its value is the list's trust. It works when every contact agreed to hear from the business, the sending domain is healthy, each email is worth opening, and the plan is judged on orders or qualified replies. It fails when old or borrowed contacts are mailed, frequency jumps overnight, opens are taken as results, or growth is bought with an offer the owner never approved. This skill plans the channel: who is on the list and why, how it grows, how mail lands, and what goes out when. Writing one email belongs to `10-email-copy`; automated sequences belong to `12-email-sequences` and `15-lifecycle`.
@@ -94,6 +98,10 @@ End with the **Principle, framework, source** block:
 - [ ] Platform and legal facts are dated or *to confirm*; the plan says nothing is sent or imported without approval.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Engagement-Based Sunsetting and Inbox-Placement Hygiene Protocol (Chad White).
 
 ## Principle and source
 

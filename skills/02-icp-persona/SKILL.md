@@ -5,6 +5,10 @@ metadata:
   section: "02 Customer"
   covers: "Empathy map; ICP / persona"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # ICP and personas
 
 Every downstream skill writes for someone. The ICP says which accounts or people to pursue and which to turn away. Personas say how each role in the purchase thinks and talks. Both are built from the customers who succeeded, compared with those who churned or never bought, not from a stereotype.

@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Earned publicity showmanship (Barnum); News-event PR and third-party authority (Bernays); Newsjacking; PR / earned media"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # PR
 
 Earned media works when a story is true, new and useful to one outlet's readers, and those readers are the buyer. It fails when the pitch is an announcement nobody asked for, the "data" is a handful of customers sold as an industry finding, a person's story is told without their permission, the target is a famous outlet the buyer never reads, or a news hook is forced onto a tragedy. The plan's job is to find the stories the business can stand behind, match each to outlets its buyers follow, and pitch them so a journalist or host can say yes.
@@ -94,6 +98,10 @@ End with the **Principle, framework, source** block:
 - [ ] Coverage is judged on leads or calls with counts; the plan says nothing is pitched or published without approval.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Third-Party Cause and Coalition Mobilization (Carl Byoir) and Spokesperson Media Tour / 4-Pillar Trust Barometer Audit (Daniel Edelman).
 
 ## Principle and source
 

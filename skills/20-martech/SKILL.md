@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "CRM; Marketing automation; Martech stack; RevOps"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Martech stack
 
 A martech map shows every marketing tool, the job it does, the data it sends and receives, who owns it and what it costs, so overlaps, gaps and broken hand-offs become visible. It works when it is built from what is actually installed and paid for, data flows are traced end to end (for example a cancellation reaching the email tool), each tool has one owner, and changes are justified by a job the business needs. It fails when tools are bought for features nobody uses, two tools do one job, nobody owns the connections, or a new CRM is chosen before the process it should support is clear.

@@ -5,6 +5,10 @@ metadata:
   section: "01 Market"
   covers: "Demand analysis"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Demand check
 
 Selling into existing demand is fast and cheap; creating demand is slow and expensive. This skill finds out which one this business faces. It reads the traces buyers and competitors leave: what people search for and how often, who pays to show up on those searches, how many providers serve the need, and what they charge. Then it decides whether the job is to capture demand that exists or to create it, and for which terms.

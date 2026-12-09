@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Checkout optimization"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Checkout
 
 The checkout is where a decided buyer either pays or leaves. Most losses here are friction and surprise, not lack of desire: a forced account, fields nobody uses, a shipping cost that appears at the last step, terms the buyer can't find, a payment method they don't have. This skill maps the checkout step by step from evidence, cuts what doesn't need to be there, shows what the buyer needs to know before paying, and ranks the changes as tests. It changes nothing live.
@@ -28,6 +32,8 @@ If there is no checkout material, do not audit an imagined checkout. Write the p
 ## Process
 
 Use [references/checkout-friction.md](references/checkout-friction.md) for the field test, the surprise list and the payment and account rules.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Map the checkout as it is,** step by step, from the walk-through: every field, whether it is required, who uses it and for what. Copy the step definitions from the export.
 2. **Read the numbers.** Sum and rate every step with a hand step table (sum each step, then show each step's count ÷ the previous step's and ÷ the first step's, with numerator and denominator; also split by `<column>`), never by eye, overall and by device and visitor type. Name the step that loses the most buyers, for whom, with counts. Count poll answers with a hand tally (one line per item, counted one by one) or copy the source's own counts, and treat them as stated reasons from the people who answered, not measured causes.

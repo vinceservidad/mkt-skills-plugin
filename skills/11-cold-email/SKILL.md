@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Account-Based Marketing (ABM); Cold outreach"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Cold email
 
 Cold outreach works when a short list of accounts that fit is written to one at a time, with a reason to write today, one useful point and a small ask. It fails when the list is bought or scraped by title, the first line is fake personalization, the sender's main domain blasts hundreds a day, the proof is borrowed, or success is counted in opens. The plan's job is to pick the accounts that fit, earn each reply, protect the domain, stay inside the law, and judge the work on qualified conversations the business can take on.
@@ -100,6 +104,10 @@ End with the **Principle, framework, source** block:
 - [ ] The plan says nothing is sent, bought or imported without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Lumpy-Mail Pattern Interrupt (Gary Halbert) and Three-Tier ABM ACV Allocation (Bev Burgess).
 
 ## Principle and source
 

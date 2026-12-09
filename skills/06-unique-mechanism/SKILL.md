@@ -5,6 +5,10 @@ metadata:
   section: "06 Positioning"
   covers: "Unique mechanism"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Unique mechanism
 
 When every competitor promises the same result, a bigger promise stops working. What still works is the *how*: a named, believable reason this product gets the result when the alternatives didn't. A unique mechanism has two halves. The **problem mechanism** explains why the buyer's earlier attempts failed (the real cause, not their fault). The **solution mechanism** is the specific method, process, ingredient or set-up that deals with that cause. It must be true: a mechanism is found in how the business already delivers, never invented for the copy.
@@ -93,6 +97,10 @@ End with the **Principle, framework, source** block:
 - [ ] `message.md` is not edited; any difference is handed to `08-message-doc`.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source. No unmarked inference.
 - [ ] Only `## Unique mechanism` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbook (Georgi UMP/UMS Dual-Mechanism Split and RMBC Production System).
 
 ## Principle and source
 

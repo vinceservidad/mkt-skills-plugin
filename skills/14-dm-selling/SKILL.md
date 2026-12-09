@@ -5,6 +5,10 @@ metadata:
   section: "14 Sales"
   covers: "DM / chat selling"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # DM selling
 
 A direct message is a conversation, not a broadcast. DM selling works when the seller answers the person's actual question fast, asks one or two questions to see if they fit, invites the ones who do to the next step (a call, a resource, a checkout), and lets the rest go kindly. It fails when people get a pitch the moment they reply, the price is hidden behind a call when they asked for it, replies take days, or cold messages are sprayed at people who never engaged. Platform rules on automated and bulk messages are strict.
@@ -29,6 +33,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/dm-guide.md](references/dm-guide.md) for the open, qualify, invite, close flow, reply times, price questions and platform rules.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/methods.md](references/methods.md).
 
 1. **Read the DM funnel.** Count messages, replies, calls booked and clients from `inputs/` with a hand tally (one line per item, counted one by one), with each step's rate *calculated*. Name where people drop (no reply, slow reply, no next step).
 2. **Common openings.** Group what people write first (a price question, a resource request, a comment on a post) and write a reply for each that answers the question first.

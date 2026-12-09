@@ -1,0 +1,14 @@
+{
+  "name": "mkt-skills-plugin",
+  "owner": {
+    "name": "Vince Servidad",
+    "email": "hi@mktskills.com"
+  },
+  "description": "The Marketing Skills plugin for Claude, from its source repository.",
+  "plugins": [
+    {
+      "name": "mkt-skills",
+      "source": "./"
+    }
+  ]
+}

@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Retargeting"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Retargeting
 
 Most visitors leave without acting. Retargeting follows up with each group differently, according to how far they got: a visitor needs proof, a cart abandoner needs the last objection answered, a buyer needs the next offer, or nothing. One message for everyone wastes money and annoys people.
@@ -75,6 +79,10 @@ End with the **Principle, framework, source** block:
 - [ ] Consent and tracking prerequisites are named, with no workarounds.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Mere Exposure Familiarity Curve and Wear-Out Cap (Robert Zajonc).
 
 ## Principle and source
 

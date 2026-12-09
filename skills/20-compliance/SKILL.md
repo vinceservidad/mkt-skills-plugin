@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "Compliance checklist; Consent and privacy; Dark patterns (what not to do)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Compliance check
 
 A compliance check finds claims, consent gaps and design tricks that could mislead buyers, break a platform's rules or the law, or damage trust, before they ship. It works when each claim is matched to the evidence that supports it, consent and privacy are checked against how data is actually collected and used, dark patterns are named plainly, and each finding cites the rule with its source and date or says it needs a lawyer to confirm. It fails when it is a generic checklist, legal rules are stated from memory, or the check approves a claim because competitors make it.
