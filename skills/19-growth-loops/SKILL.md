@@ -5,6 +5,10 @@ metadata:
   section: "19 Growth"
   covers: "Flywheel; Growth loops"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Growth loops
 
 A growth loop is a cycle where new customers or their output bring the next ones: customers refer friends, content brings searchers who create more content, revenue funds ads that bring revenue. It works when the loop is drawn step by step with real rates, the cycle time and the multiplier per cycle are measured or labelled assumptions, the weakest step is fixed first, and the loop is checked to be closing (each cycle brings back at least part of what went in). It fails when a funnel is renamed a flywheel, a loop is claimed with no measured return, incentives buy low-value customers, or the loop's maths is assumed rather than counted.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Ref
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/growth-loops-guide.md](references/growth-loops-guide.md) for loop types, step metrics, cycle time, the multiplier per cycle, the flywheel and incentive risks.
+
+- See [references/methods.md](references/methods.md) for Walt Disney's Multi-Touchpoint IP Synergy Flywheel (1957 Disney Map).
 
 1. **Candidate loops.** From the business: referral or word of mouth, content or SEO, paid (revenue funds acquisition), sales, or user-generated content. Draw each as steps that return to the start.
 2. **Step rates.** Each step's rate from `inputs/` with its source, or *unknown*; compute with hand group totals (add each numeric column within the group, then divide for each ratio; a zero denominator is n/a).

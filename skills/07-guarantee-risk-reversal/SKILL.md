@@ -5,6 +5,10 @@ metadata:
   section: "07 Offer"
   covers: "Guarantee / risk reversal"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Guarantee and risk reversal
 
 Every risk you remove is a sale you didn't lose. A good guarantee answers the specific fear that stops this buyer, which is often not "I want my money back". It shifts that risk to the seller, and it costs less than the sales it wins. This skill designs that guarantee and states its exposure honestly.

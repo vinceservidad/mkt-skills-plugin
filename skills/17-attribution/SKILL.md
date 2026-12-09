@@ -5,6 +5,10 @@ metadata:
   section: "17 Measurement"
   covers: "Attribution; Marketing Mix Modeling"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Attribution
 
 Attribution splits credit for sales across the channels that touched the buyer. Every model is a view, not the truth: last click under-credits channels that start demand, platform reports over-credit themselves, and self-reported surveys miss what people forget. Attribution works when the business compares several views against the system of record, picks one primary view for decisions with its caveats, and tests the big questions with incrementality. It fails when one platform's ROAS is taken as fact, credit adds up to more sales than exist, or a model is chosen because a tool defaults to it. Marketing Mix Modeling needs enough history and spend variation to be useful.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Pla
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/attribution-guide.md](references/attribution-guide.md) for attribution views, their biases, reconciliation, MMM requirements and decision rules.
+
+- See [references/methods.md](references/methods.md) for Simon Broadbent's Adstock carryover and half-life decay model.
 
 1. **Check collection first.** If the tracking plan or reconciliation shows a defect (platform conversions above total orders), say so and read attribution only after correcting or excluding it.
 2. **Lay out the views.** For each channel and the same period: spend, platform-reported conversions and revenue, source-system orders by UTM (last click), and self-reported source, computed with hand group totals (add each numeric column within the group, then divide for each ratio; a zero denominator is n/a). Show the total each view claims against total orders.

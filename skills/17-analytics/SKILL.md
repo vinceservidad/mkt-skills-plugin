@@ -5,6 +5,10 @@ metadata:
   section: "17 Measurement"
   covers: "Cohort analysis; Funnel analytics"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Analytics
 
 Analysis answers one business question with data, and says how sure the answer is. It works when the question is stated first, the source and its limits are named, every rate has its denominator and window, segments are compared on equal terms, and the answer separates what the data shows from what it suggests. It fails when the analysis is a tour of every chart, rates are compared across different windows, small samples are treated as patterns, or correlation is reported as cause. Building warehouses and pipelines belongs to analytics engineering, not this skill.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. The
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/analytics-guide.md](references/analytics-guide.md) for funnel and cohort methods, denominators and windows, segment comparisons, sample-size caution and causal language.
+
+- See [references/methods.md](references/methods.md) for Ehrenberg's Double Jeopardy and Duplication of Purchase diagnostic and A.C. Nielsen's retail offtake vs. shipment audit.
 
 1. **The question.** State the business question and the decision it feeds in one or two sentences.
 2. **The data.** Name each source, its grain, period, and known limits (sampling, tracking defects, self-report). If sources disagree, say which is the system of record.

@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Content marketing; Content repurposing"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Content strategy
 
 Content earns attention by answering the questions buyers already have, in the order they have them. A strategy picks the few pillars where the business's real expertise meets an evidenced buyer pain, maps each topic to a stage of the journey with a next step, and plans how each piece reaches people and turns them into subscribers the business owns. A list of fifty blog titles is not a strategy; neither is a cadence nobody can keep.
@@ -95,6 +99,10 @@ End with the **Principle, framework, source** block:
 - [ ] Measurement ties each stage to a business outcome with its attribution method or gap; views are not outcomes.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Complementary-Usage Content Engine (Michelin), Medium-Native Grammar (McLuhan), and Content Inc. 6-Step Model (Pulizzi).
 
 ## Principle and source
 

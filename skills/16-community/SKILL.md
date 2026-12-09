@@ -5,6 +5,10 @@ metadata:
   section: "16 Referral and Community"
   covers: "Ambassador programs; Community-led growth; Customer advisory boards"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Community
 
 A community is people who come back because they get something from each other, not just from the business. Community-led growth works when the community has a clear purpose for a defined group, a ritual that gives people a reason to show up, a value exchange members feel, a host with time to run it, and a measure beyond member count. It fails when it is a broadcast channel with a group name, the founder promises daily posts they can't keep, it is open to everyone and so to no one, or success is the number of sign-ups. Ambassador programs and customer advisory boards are small, deliberate forms that often fit better.
@@ -28,6 +32,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/community-guide.md](references/community-guide.md) for community types, purpose, rituals, the value exchange, host capacity and engagement measures.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/methods.md](references/methods.md).
 
 1. **Evidence of demand.** What customers have asked for (to meet peers, to learn, to share), counted from `inputs/` with a hand tally (one line per item, counted one by one). No demand evidence means start small and test.
 2. **Purpose and members.** One purpose tied to a job, for a defined group (customers only, the ICP, or a wider audience), with who is not a member and why.

@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Cart abandonment recovery"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Cart recovery
 
 Someone who left a cart or checkout was close to buying. A recovery sequence brings them back by solving the reason they left: a question, a doubt, a surprise cost, or simply being interrupted. It escalates the reason to return (help, then the answer to the top objection with proof, then the risk taken away), not the discount. It messages only people who may be messaged, stops the moment they buy, and is judged by the orders it adds, not the orders it touches. It changes nothing live.

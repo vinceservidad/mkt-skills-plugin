@@ -5,6 +5,10 @@ metadata:
   section: "08 Message"
   covers: "4Ps of persuasion (taught by AWAI); Big Idea; Big Idea 5-question test (Ogilvy); Enemy / villain; Intensification and copy mechanics (Schwartz); Laddering (benefit ladder); Message house; Reason Why (Hopkins); Rule of One; SUCCESs (Heath)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Message document
 
 Decide what you say before writing any ad or page. One message, one idea, one reader. A claim with a reason beats the bare claim, and the best message is usually found in customer research, not invented. The message document is the single source that copy, creative and funnel skills read, so they all say the same thing.
@@ -88,6 +92,10 @@ Then check every quotation in the file you wrote by hand: any quotation of four 
 - [ ] Claims about competitors or the category cite a source or carry `(assumption)`.
 - [ ] No invented results, numbers or credentials. Quotation marks hold only buyers' exact words, and proposed lines are in italics.
 - [ ] Only the six owned sections changed. Each has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Responsive Chord / Resonance Theory (Tony Schwartz) for evoking stored buyer memories.
 
 ## Principle and source
 

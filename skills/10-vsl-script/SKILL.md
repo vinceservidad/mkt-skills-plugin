@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "Perfect Webinar; Star–Story–Solution; VSL"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # VSL and webinar script
 
 A sales video or webinar changes beliefs in order: it names one big domino (the belief that, once knocked over, makes buying inevitable), then rebuilds the vehicle, internal and external beliefs with true stories and proof, then presents the offer. This skill scripts it from the story, offer and proof already decided, never from invented results.
@@ -82,6 +86,10 @@ End with the **Principle, framework, source** block:
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] Each quote is attributed to the person and source it came from; no speaker is built from two sources.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Live-Demo Proof and Installment Price-Drop Close / DRTV Formula (Ron Popeil).
 
 ## Principle and source
 

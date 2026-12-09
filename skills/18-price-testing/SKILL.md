@@ -5,6 +5,10 @@ metadata:
   section: "18 Experimentation"
   covers: "Price testing"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Price testing
 
 A price test measures how buyers respond to a different price or offer, so a pricing decision rests on behaviour rather than opinion. It works when the test compares new buyers in separate cohorts, periods, regions or clearly different offers, measures revenue and margin per visitor plus retention (not just conversion), protects existing customers, and is fair and legal. It fails when two people see different prices for the same thing at the same time without reason, the test is judged on conversion alone, existing subscribers are surprised, or one short test is treated as the permanent price.

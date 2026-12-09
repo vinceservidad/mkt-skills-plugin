@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Podcast marketing / guesting; YouTube / video marketing"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Podcast and video
 
 Podcasts and video let a buyer spend twenty minutes with the founder before they ever talk. Guesting on shows the buyer already follows borrows a trusted host's audience and costs only time; running a channel or show builds an asset but needs a cadence the business can keep for months. The channel works when shows and topics are chosen for the ICP, every episode teaches something the buyer needs, and the work is judged on leads and clients it brings. It fails when a channel starts at a cadence nobody can sustain, shows are picked by size, private client material is reused, or views are the goal.
@@ -95,6 +99,10 @@ End with the **Principle, framework, source** block:
 - [ ] Platform facts are dated or *to confirm*; the plan says nothing is pitched or published without approval.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Google Hero, Hub, Help YouTube content model (note: Google ABCD paid-video rules stay in `09-ad-creative` and `11-paid-social`).
 
 ## Principle and source
 

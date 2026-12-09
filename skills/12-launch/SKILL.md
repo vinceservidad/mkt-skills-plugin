@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Keynote launch playbook (Jobs); Launch playbook; Product Launch Formula"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Launch
 
 This is the launch playbook for any offer, product launches included (a new product, course, cohort, beta or relaunch), built on the Product Launch Formula. A launch concentrates attention and decision into a short window. It builds anticipation with useful pre-launch content, opens the cart, and closes it on a real date or limit. The urgency is the engine, so it must be true: a fake close date that reopens tomorrow trains buyers to wait and breaks trust.

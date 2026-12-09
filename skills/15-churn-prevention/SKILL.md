@@ -5,6 +5,10 @@ metadata:
   section: "15 Retention"
   covers: "Churn analysis; Churn reason coding & save verification; Customer success; Dunning / failed-payment recovery; Exit surveys / save offers"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Churn prevention
 
 Churn falls when the reason customers leave is fixed. Diagnosis comes first: voluntary cancellation, involuntary loss from failed payments, quiet lapse, and active risk are different problems with different fixes. It works when the exit reasons are counted, failed payments are recovered with notice and retries, customers who need a break can pause, save offers match a diagnosed reason, and the result is checked over the months that matter. It fails when cancellation is hidden or made hard, a discount is the default answer, consent or suppression is overridden, or a delayed cancellation is counted as a save.

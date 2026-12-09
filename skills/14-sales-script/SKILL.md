@@ -5,6 +5,10 @@ metadata:
   section: "14 Sales"
   covers: "Challenger Sale; CLOSER (Hormozi); Consultative / solution selling; Proposal and pricing presentation; Sales script; Sandler; Setter–closer model; Straight Line"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Sales script
 
 A sales call is a conversation the buyer should leave clearer, whether or not they buy. A script works when it spends most of the call on the buyer's situation, plays back the gap in their own words, presents only the part of the offer that closes that gap, handles the real objection, and asks for a decision with true terms. It fails when the seller talks first and longest, invents urgency, pushes past a no, or reads lines that ignore what the buyer just said. This skill writes the call structure, the questions and the close; deep discovery questioning belongs to `14-discovery-spin` and the objection answers to `14-objection-handling`.

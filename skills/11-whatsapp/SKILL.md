@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "WhatsApp & conversational messaging"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # WhatsApp and conversational messaging
 
 In much of the world — the UK, Europe, Latin America, Asia and the Middle East — WhatsApp is where customers already read messages and talk to brands, often outperforming SMS and email for reply speed and order recovery. Unlike plain SMS, WhatsApp is a rich two-way thread governed by Meta's strict opt-in rules, pre-approved message templates (Utility, Marketing, Authentication), a 24-hour customer-service window and per-message quality ratings that throttle or pause accounts when users block or report spam. WhatsApp works when opt-in is explicit and channel-specific (a phone number collected for delivery is not WhatsApp marketing consent), utility/service threads that solve real friction come before promotional broadcasts, conversations feel human with quick-reply buttons and a clear human hand-off, and broadcasts are tightly capped. It fails when brands import checkout phone lists without opt-in, blast unrequested promos that tank quality rating, or trap customers in dead-end bots.

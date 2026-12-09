@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Social media marketing"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Social
 
 Organic social is borrowed attention on a platform you don't control. It works when the business shows up where its buyers already are, in the platform's native format, gives useful things far more often than it asks, answers the people who reply, and turns the attention into subscribers it owns. It fails when a business posts everywhere, chases reach from the wrong audience, or keeps a cadence for six weeks and then goes silent.
@@ -96,6 +100,10 @@ End with the **Principle, framework, source** block:
 - [ ] Reach and reactions are labelled signals; each series has an outcome metric and attribution method or gap.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Reverse Pyramid Content Distribution and Jab-Jab-Jab-Right-Hook workflow (Gary Vaynerchuk).
 
 ## Principle and source
 

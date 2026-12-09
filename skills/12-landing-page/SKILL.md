@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Landing page"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Landing page
 
 A landing page serves one visitor from one source with one offer and one call to action. The page must match the ad or link the visitor came from, speak to their temperature and awareness, and remove the doubts that stop this visitor, nothing more.
@@ -78,6 +82,11 @@ End with the **Principle, framework, source** block:
 - [ ] Proof, offers and terms come from context and are listed in the claims table. Nothing is invented.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Landing-page persuasion and audit frameworks from Cialdini, Krug, Eisenberg & Eisenberg, Tim Ash, and Oli Gardner.
+- [references/page-build-checklist.md](references/page-build-checklist.md): only when the person asks you to build the approved page itself (HTML, a site builder or a CMS). The checks for structure, type, contrast, interaction, media and speed, each reported as passed or failed.
 
 ## Principle and source
 

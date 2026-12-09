@@ -5,6 +5,10 @@ metadata:
   section: "06 Positioning"
   covers: "Comparison / alternative pages; Competitive posture playbook (Kotler)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Competitor pages
 
 A buyer who searches *X vs Y* or *alternatives to X* is close to a decision and suspicious of every vendor's page. The page that wins their trust is the one that is fair: it says who each option is best for, including when the competitor is the better fit, states only facts it can show with a date, and makes the business's position obvious to the buyer it is actually for. A page that sneers, guesses at a rival's prices or overclaims is a liability as well as a weak page.

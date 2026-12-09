@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Trust signals"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Trust signals
 
 Trust on a page is built by proof, consistency and design quality, not by claims of trustworthiness. A trust signal earns its place only if it is true, specific, permitted, and placed next to the doubt it answers. One unsupported badge or invented testimonial can cost more trust than ten real reviews earn. This skill audits the trust elements a page has, takes down what is unsupported, and places real proof at the decision points. It changes nothing live.

@@ -5,6 +5,10 @@ metadata:
   section: "09 Creative Strategy"
   covers: "Creative brief; Honest admission and visual-verbal tension (Bernbach); Message–market–media match (Kennedy)"
 ---
+<!-- generated:rules:start -->
+Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, check that platform's own current documentation, and do not present a pattern, heuristic or tactic as a proven best practice.
+<!-- generated:rules:end -->
+
 # Creative brief
 
 A creative brief is the contract between strategy and the people who make the work. It gives them one audience, one insight, one message and the proof behind it, so they can be creative about the execution instead of guessing at the strategy. A brief that lists five messages gets five half-ads; a brief with an invented offer gets ads the business can't honour.
@@ -98,6 +102,10 @@ End with the **Principle, framework, source** block:
 - [ ] Platform specs are cited with a dated first-party source or marked *to confirm*.
 - [ ] Quotation marks hold only exact source words, and every quotation was checked word for word against a source.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/methods.md](references/methods.md): Creative brief and planning frameworks from Feldwick, Jane Newman, Vaughn (FCB Grid), Rossiter-Percy, Dusenberry, Mark Pollard, Russell Davies & Julian Cole, and Faris Yakob.
 
 ## Principle and source
 
